@@ -1,0 +1,41 @@
+
+# Python virtual environments
+/backend/backend/
+.venv/
+.venv-1/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+/tokens.txt
+
+# Django
+/backend/media/
+/backend/staticfiles/
+*.sqlite3
+*.log
+
+# React
+node_modules/
+dist/
+build/
+
+# Postman local data
+.postman/
+postman/
+
+# IDE
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
